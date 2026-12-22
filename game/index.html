@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sambal Reef Grand Prix — Kart Racer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%81%3C/text%3E%3C/svg%3E">
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#073b4c;font-family:Verdana,Geneva,sans-serif}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#0b6b7a,#042f3d 72%)}
+  canvas{width:100vw;height:100vh;display:block;background:#0a7d8c}
+  .sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Sambal Reef Grand Prix kart racing game"></canvas>
+</div>
+<p class="sr">Sambal Reef Grand Prix: 8 karts, 3 laps, item boxes, drift boosts and a chequered finish. Drive with WASD or arrow keys. Drift with Shift, use an item with Space or mouse click, pause with P, restart with R.</p>
+<noscript><p style="color:#fff;text-align:center">This kart racer needs JavaScript enabled.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
